@@ -1,0 +1,4 @@
+site: fake
+  - page: test
+  - other page: other test
+
