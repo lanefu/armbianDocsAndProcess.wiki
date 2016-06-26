@@ -1,0 +1,1 @@
+armbian is debian but for arm and well maitained
