@@ -32,7 +32,7 @@ Please keep all discussion for this issue on the forum topic available below:
 
 ```
 
-    - ![step4](images/taskProcess4.png)
+![step4](images/taskProcess4.png)
 
 ## Task tracking with GitHub Issues ##
 
