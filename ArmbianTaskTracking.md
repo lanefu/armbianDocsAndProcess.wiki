@@ -24,13 +24,12 @@ Not all support issues are tasks, but a support issue can generate a task.
     - ![step2](images/taskProcess3.png)
 1. Copy the URL of task subforum topic just created
 1. Create comment on GitHub Issue with the following Content:
-
-    - `
+    -
+    ```     
 Please keep all discussion for this issue on the forum topic available below:
 
 [URL](URL)
-
-`
+    ```
     - ![step4](images/taskProcess4.png)
 
 ## Task tracking with GitHub Issues ##
