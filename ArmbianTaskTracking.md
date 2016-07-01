@@ -17,11 +17,11 @@ Not all support issues are tasks, but a support issue can generate a task.
 ## Task Creation Procedure ##
 
 1. Create issue in [Armbian GitHub Repo](https://github.com/igorpecovnik/lib/issues) under appropriate milestone
-    - [!step1](images/taskProcess1.png)
+    - ![step1](images/taskProcess1.png)
 1. Copy the numeric ID of issue created
 1. Create new topic under the Tasks subforum on the [Armbian Forums](http://forum.armbian.com/index.php/forum/15-tasks/)
     - Use the the naming convention of `[ISSUE_ID] - Issue Name`
-    - [!step2](images/taskProcess3.png)
+    - ![step2](images/taskProcess3.png)
 1. Copy the URL of task subforum topic just created
 1. Create comment on GitHub Issue with the following Content:
 
@@ -31,7 +31,7 @@ Please keep all discussion for this issue on the forum topic available below:
 [URL](URL)
 
 ```
-    - [!step4](images/taskProcess4.png)
+    - ![step4](images/taskProcess4.png)
 ## Task tracking with GitHub Issues ##
 
 GitHub Issues provide an easy method to track and filter tasks by using tags and milestones.  Issues also make it easy to easily associate commits and merge requests with a task.  Effectively we just use GitHub issues for the metadata for reporting.
