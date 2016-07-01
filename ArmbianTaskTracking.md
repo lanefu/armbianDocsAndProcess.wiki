@@ -31,6 +31,7 @@ Please keep all discussion for this issue on the forum topic available below:
 [URL](URL)
     ```
     - ![step4](images/taskProcess4.png)
+1. Lock comments on GitHub Issue
 
 ## Task tracking with GitHub Issues ##
 
